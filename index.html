@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LeadFlow - A simple lead management dashboard for tracking and organizing sales prospects.">
+    <title>LeadFlow | Lead Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>LeadFlow</h1>
+            <p>Manage your leads. Track your growth.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to your Dashboard</h2>
+            <p>Keep track of your prospects and manage your sales pipeline.</p>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <h3>Total Leads</h3>
+                <p id="totalLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Qualified Leads</h3>
+                <p id="qualifiedLeads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>New Leads</h3>
+                <p id="newLeads">0</p>
+            </div>
+        </section>
+
+        <section class="lead-form">
+            <h2>Add a New Lead</h2>
+
+            <form id="leadForm">
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter lead name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter email address"
+                    required
+                >
+
+                <label for="status">Lead Status</label>
+                <select id="status">
+                    <option value="New">New</option>
+                    <option value="Qualified">Qualified</option>
+                    <option value="Contacted">Contacted</option>
+                </select>
+
+                <button type="submit">Add Lead</button>
+            </form>
+        </section>
+
+        <section class="lead-list">
+            <h2>Lead Directory</h2>
+            <div id="leadContainer">
+                <p>No leads added yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>LeadFlow &copy; 2026. Built for better lead management.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
